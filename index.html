@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Edelman Partners</title>
+  <!-- Load the background image and fonts early so the page appears all at once -->
+  <link rel="preload" href="image2EPhero.jpg" as="image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Stint+Ultra+Expanded&family=Montserrat:wght@300&family=Source+Sans+Pro:wght@300;400&display=swap" rel="stylesheet">
   <!-- Favicon -->
@@ -28,7 +32,7 @@
     /* Hero Section */
     .hero {
       position: relative;
-      background: url('image2EPhero.png') center/cover no-repeat;
+      background: #01262f url('image2EPhero.jpg') center/cover no-repeat;
       min-height: 60vh;
       display: flex; align-items: center; justify-content: center;
       padding: 40px 20px; text-align: center;
@@ -67,7 +71,7 @@
     section { position: relative; overflow: hidden; }
     section::before {
       content: ''; position: absolute; inset: 0;
-      background: url('image2EPhero.png') no-repeat;
+      background: #01262f url('image2EPhero.jpg') no-repeat;
       background-size: cover;
       background-position: center top;
       filter: blur(1px); transform: scale(1.05);
